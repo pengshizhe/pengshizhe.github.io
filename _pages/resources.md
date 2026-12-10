@@ -10,6 +10,7 @@ author_profile: true
 * [<i>Economic Applications of Game Theory</i>](https://www.bilibili.com/video/BV124at63ECR/?spm_id_from=333.337.search-card.all.click) by Ian Ball at MIT
 * [<i>Algorithmic Game Theory</i>](https://www.bilibili.com/video/BV1Vk4y1m7bN/?spm_id_from=333.337.search-card.all.click&vd_source=5e2efe1acd565d3221bd997c2da42079) by Tim Roughgarden at Stanford University
 * [<i>Learning in Games (and Games in Learning)</i>](https://www.bilibili.com/video/BV124at63ECR/?spm_id_from=333.337.search-card.all.click) by Aaron Roth at University of Pennsylvania
+* [<i>Infonomics I: Business Information Economics and Data Monetization</i>](https://www.bilibili.com/video/BV124at63ECR/?spm_id_from=333.337.search-card.all.click) by Doug Laney at UIUC
 
 ## 经济学
 * [<i>Psychology and Economics</i>](https://www.bilibili.com/video/BV1fvvWBJEvN/?spm_id_from=333.337.search-card.all.click&vd_source=5e2efe1acd565d3221bd997c2da42079) by Frank Schilbach at MIT
@@ -34,15 +35,23 @@ author_profile: true
 * [<i>Deep Reinforcement Learning</i>](https://www.bilibili.com/video/BV1Kc411D7W8/?spm_id_from=333.337.search-card.all.click&vd_source=5e2efe1acd565d3221bd997c2da42079) by Sergey Levine at UC Berkeley
 
 ## 管理学
-* [<i>Risk and Decision Analysis</i>](https://www.bilibili.com/video/BV1FnpUzCEbB/?spm_id_from=333.1007.top_right_bar_window_custom_collection.content.click&vd_source=5e2efe1acd565d3221bd997c2da42079) by Richard de Neufville at MIT 
+* [<i>Risk and Decision Analysis</i>](https://www.bilibili.com/video/BV1FnpUzCEbB/?spm_id_from=333.1007.top_right_bar_window_custom_collection.content.click&vd_source=5e2efe1acd565d3221bd997c2da42079) by Richard de Neufville at MIT
+* [<i>Simulation Models for Decision Making</i>](https://www.bilibili.com/video/BV1hWk8z4EUN?spm_id_from=333.788.videopod.sections&vd_source=5e2efe1acd565d3221bd997c2da42079) by Alok Gupta at University of Minnesota
+* [<i>The Analytics Edge</i>](https://www.bilibili.com/video/BV17aa66xEwz/?spm_id_from=333.1387.favlist.content.click&vd_source=5e2efe1acd565d3221bd997c2da42079) by Dimitris Bertsimas at MIT
 
 ## 可靠性
 * [<i>Software Quality and Testing</i>](https://www.bilibili.com/video/BV1umW163EL4/?spm_id_from=333.1387.favlist.content.click&vd_source=5e2efe1acd565d3221bd997c2da42079) by Kla Tantithamthavorn at Monash University
 * [<i>Statistical Process Control (SPC) Using Microsoft Excel</i>](https://www.bilibili.com/video/BV1ozEXz3ELP/?spm_id_from=333.1387.favlist.content.click&vd_source=5e2efe1acd565d3221bd997c2da42079) by Ray Harkins at Udemy
+* [<i>试验设计与统计</i>](https://www.bilibili.com/video/BV1tx411m7uf/?spm_id_from=333.1387.favlist.content.click) by 方萍 at 浙江大学
 
 ## 创业
 * [<i>Nuts and Bolts of New Ventures</i>](https://www.bilibili.com/video/BV1VXCazuEGz/?spm_id_from=333.1387.favlist.content.click&vd_source=5e2efe1acd565d3221bd997c2da42079) by Joseph Hadzima at MIT
 * [<i>View From The Top</i>](https://www.bilibili.com/video/BV1f7NLe5EtH/?spm_id_from=333.337.search-card.all.click&vd_source=5e2efe1acd565d3221bd997c2da42079) at Stanford University
+* [<i>How to Start a Startup</i>](https://www.bilibili.com/video/BV1Khg561EjG/?spm_id_from=333.1387.favlist.content.click&vd_source=5e2efe1acd565d3221bd997c2da42079) at Stanford University
+* [<i>Innovation Teams</i>](https://www.bilibili.com/video/BV1aHgj6bEz6/?spm_id_from=333.788.player.switch&vd_source=5e2efe1acd565d3221bd997c2da42079&p=2) by Luis Perez-Breva at MIT
+
+## 统计学
+* [<i>Statistical Rethinking</i>](https://www.bilibili.com/video/BV1tdn76nEKw/?spm_id_from=333.1387.favlist.content.click&vd_source=5e2efe1acd565d3221bd997c2da42079) by Richard McElreath at Max Planck Institute for Evolutionary Anthropology
 
 ## 个人成长
 * [<i>How to Speak</i>](https://www.bilibili.com/video/BV1tU4y187xz/?spm_id_from=333.337.search-card.all.click&vd_source=5e2efe1acd565d3221bd997c2da42079) by Patrick Winston at MIT ✅
