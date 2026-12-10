@@ -38,11 +38,14 @@ author_profile: true
 * [<i>Risk and Decision Analysis</i>](https://www.bilibili.com/video/BV1FnpUzCEbB/?spm_id_from=333.1007.top_right_bar_window_custom_collection.content.click&vd_source=5e2efe1acd565d3221bd997c2da42079) by Richard de Neufville at MIT
 * [<i>Simulation Models for Decision Making</i>](https://www.bilibili.com/video/BV1hWk8z4EUN?spm_id_from=333.788.videopod.sections&vd_source=5e2efe1acd565d3221bd997c2da42079) by Alok Gupta at University of Minnesota
 * [<i>The Analytics Edge</i>](https://www.bilibili.com/video/BV17aa66xEwz/?spm_id_from=333.1387.favlist.content.click&vd_source=5e2efe1acd565d3221bd997c2da42079) by Dimitris Bertsimas at MIT
+* [<i>Decision Making Under Uncertainty</i>](https://www.bilibili.com/video/BV1oYi6YuExe/?spm_id_from=333.1387.favlist.content.click&vd_source=5e2efe1acd565d3221bd997c2da42079) by Mykel Kochenderfer at Stanford University
 
 ## 可靠性
 * [<i>Software Quality and Testing</i>](https://www.bilibili.com/video/BV1umW163EL4/?spm_id_from=333.1387.favlist.content.click&vd_source=5e2efe1acd565d3221bd997c2da42079) by Kla Tantithamthavorn at Monash University
 * [<i>Statistical Process Control (SPC) Using Microsoft Excel</i>](https://www.bilibili.com/video/BV1ozEXz3ELP/?spm_id_from=333.1387.favlist.content.click&vd_source=5e2efe1acd565d3221bd997c2da42079) by Ray Harkins at Udemy
 * [<i>试验设计与统计</i>](https://www.bilibili.com/video/BV1tx411m7uf/?spm_id_from=333.1387.favlist.content.click) by 方萍 at 浙江大学
+* [<i>Introduction to Lean Six Sigma Methods</i>](https://www.bilibili.com/video/BV1a8o6B5EoE/?spm_id_from=333.1387.favlist.content.click&vd_source=5e2efe1acd565d3221bd997c2da42079) by Earll Murman et al. at MIT
+* [<i>Six Sigma Part 2: Analyze, Improve, Control</i>](https://www.bilibili.com/video/BV12KVozQEGA/?spm_id_from=333.1387.favlist.content.click&vd_source=5e2efe1acd565d3221bd997c2da42079) by Martin Grunow and Holly Ott at Technical University of Munich
 
 ## 创业
 * [<i>Nuts and Bolts of New Ventures</i>](https://www.bilibili.com/video/BV1VXCazuEGz/?spm_id_from=333.1387.favlist.content.click&vd_source=5e2efe1acd565d3221bd997c2da42079) by Joseph Hadzima at MIT
