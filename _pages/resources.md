@@ -9,11 +9,13 @@ author_profile: true
 * [<i>Game Theory</i>](https://www.bilibili.com/video/BV1xY411Y7Wj/?spm_id_from=333.337.search-card.all.click&vd_source=5e2efe1acd565d3221bd997c2da42079) by Ben Polak at Yale University ✅
 * [<i>Economic Applications of Game Theory</i>](https://www.bilibili.com/video/BV124at63ECR/?spm_id_from=333.337.search-card.all.click) by Ian Ball at MIT
 * [<i>Algorithmic Game Theory</i>](https://www.bilibili.com/video/BV1Vk4y1m7bN/?spm_id_from=333.337.search-card.all.click&vd_source=5e2efe1acd565d3221bd997c2da42079) by Tim Roughgarden at Stanford University
+* [<i>Learning in Games (and Games in Learning)</i>](https://www.bilibili.com/video/BV124at63ECR/?spm_id_from=333.337.search-card.all.click) by Aaron Roth at University of Pennsylvania
 
 ## 经济学
 * [<i>Psychology and Economics</i>](https://www.bilibili.com/video/BV1fvvWBJEvN/?spm_id_from=333.337.search-card.all.click&vd_source=5e2efe1acd565d3221bd997c2da42079) by Frank Schilbach at MIT
 * [<i>Foundations of Economic Thought</i>](https://www.bilibili.com/video/BV1AHCNz1EtU/?spm_id_from=333.788.videopod.sections&vd_source=5e2efe1acd565d3221bd997c2da42079&p=11) by Jesús Fernández Villaverde et al. at University of Pennsylvania
 * [<i>Social and Economic Networks: Models and Analysis</i>](https://www.bilibili.com/video/BV1qGkXzPEUk/?spm_id_from=333.1387.favlist.content.click&vd_source=5e2efe1acd565d3221bd997c2da42079) by Matthew O. Jackson at Stanford University
+* [<i>Data Analysis for Social Scientists</i>](https://www.bilibili.com/video/BV1xVfzYCEyL/?spm_id_from=333.1387.favlist.content.click&vd_source=5e2efe1acd565d3221bd997c2da42079) by Esther Duflo at MIT
 
 ## AI
 * [<i>Machine Learning</i>](https://www.bilibili.com/video/BV1F3NY6kERr/?spm_id_from=333.337.search-card.all.click) by Tengyu Ma at Stanford University
@@ -36,6 +38,11 @@ author_profile: true
 
 ## 可靠性
 * [<i>Software Quality and Testing</i>](https://www.bilibili.com/video/BV1umW163EL4/?spm_id_from=333.1387.favlist.content.click&vd_source=5e2efe1acd565d3221bd997c2da42079) by Kla Tantithamthavorn at Monash University
+* [<i>Statistical Process Control (SPC) Using Microsoft Excel</i>](https://www.bilibili.com/video/BV1ozEXz3ELP/?spm_id_from=333.1387.favlist.content.click&vd_source=5e2efe1acd565d3221bd997c2da42079) by Ray Harkins at Udemy
+
+## 创业
+* [<i>Nuts and Bolts of New Ventures</i>](https://www.bilibili.com/video/BV1VXCazuEGz/?spm_id_from=333.1387.favlist.content.click&vd_source=5e2efe1acd565d3221bd997c2da42079) by Joseph Hadzima at MIT
+* [<i>View From The Top</i>](https://www.bilibili.com/video/BV1f7NLe5EtH/?spm_id_from=333.337.search-card.all.click&vd_source=5e2efe1acd565d3221bd997c2da42079) at Stanford University
 
 ## 个人成长
 * [<i>How to Speak</i>](https://www.bilibili.com/video/BV1tU4y187xz/?spm_id_from=333.337.search-card.all.click&vd_source=5e2efe1acd565d3221bd997c2da42079) by Patrick Winston at MIT ✅
