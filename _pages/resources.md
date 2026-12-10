@@ -12,10 +12,12 @@ author_profile: true
 
 ## 经济学
 * [<i>Psychology and Economics</i>](https://www.bilibili.com/video/BV1fvvWBJEvN/?spm_id_from=333.337.search-card.all.click&vd_source=5e2efe1acd565d3221bd997c2da42079) by Frank Schilbach at MIT
+* [<i>Foundations of Economic Thought</i>](https://www.bilibili.com/video/BV1AHCNz1EtU/?spm_id_from=333.788.videopod.sections&vd_source=5e2efe1acd565d3221bd997c2da42079&p=11) by Jesús Fernández Villaverde et al. at University of Pennsylvania
+* [<i>Social and Economic Networks: Models and Analysis</i>](https://www.bilibili.com/video/BV1qGkXzPEUk/?spm_id_from=333.1387.favlist.content.click&vd_source=5e2efe1acd565d3221bd997c2da42079) by Matthew O. Jackson at Stanford University
 
 ## AI
 * [<i>Machine Learning</i>](https://www.bilibili.com/video/BV1F3NY6kERr/?spm_id_from=333.337.search-card.all.click) by Tengyu Ma at Stanford University
-* [<i>Deep Learning for Computer Vision</i>](https://www.bilibili.com/video/BV1F3NY6kERr/?spm_id_from=333.337.search-card.all.click) by Fei-Fei Li et. al at Stanford University
+* [<i>Deep Learning for Computer Vision</i>](https://www.bilibili.com/video/BV1F3NY6kERr/?spm_id_from=333.337.search-card.all.click) by Fei-Fei Li et al. at Stanford University
 
 ## 具身智能
 * [<i>Modern Robotics</i>](https://www.bilibili.com/video/BV1F3NY6kERr/?spm_id_from=333.337.search-card.all.click) by Kevin Lynch at Northwestern University
@@ -30,7 +32,10 @@ author_profile: true
 * [<i>Deep Reinforcement Learning</i>](https://www.bilibili.com/video/BV1Kc411D7W8/?spm_id_from=333.337.search-card.all.click&vd_source=5e2efe1acd565d3221bd997c2da42079) by Sergey Levine at UC Berkeley
 
 ## 管理学
-* [<i>Risk and Decision Analysis</i>](https://www.bilibili.com/video/BV1FnpUzCEbB/?spm_id_from=333.1007.top_right_bar_window_custom_collection.content.click&vd_source=5e2efe1acd565d3221bd997c2da42079) by Richard de Neufville at MIT ✅
-  
+* [<i>Risk and Decision Analysis</i>](https://www.bilibili.com/video/BV1FnpUzCEbB/?spm_id_from=333.1007.top_right_bar_window_custom_collection.content.click&vd_source=5e2efe1acd565d3221bd997c2da42079) by Richard de Neufville at MIT 
+
+## 可靠性
+* [<i>Software Quality and Testing</i>](https://www.bilibili.com/video/BV1umW163EL4/?spm_id_from=333.1387.favlist.content.click&vd_source=5e2efe1acd565d3221bd997c2da42079) by Kla Tantithamthavorn at Monash University
+
 ## 个人成长
 * [<i>How to Speak</i>](https://www.bilibili.com/video/BV1tU4y187xz/?spm_id_from=333.337.search-card.all.click&vd_source=5e2efe1acd565d3221bd997c2da42079) by Patrick Winston at MIT ✅
